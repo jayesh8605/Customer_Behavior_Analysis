@@ -1,4 +1,4 @@
-<img width="594" height="329" alt="image" src="https://github.com/user-attachments/assets/0d855f3c-1cd2-42fa-82ae-404bf670c4b7" />
+<img width="864" height="484" alt="image" src="https://github.com/user-attachments/assets/449f4831-e336-4448-aa1c-00e2963d1874" />
 
 # Customer Shopping Behavior Analysis
 
